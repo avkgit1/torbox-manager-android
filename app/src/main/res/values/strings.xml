@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TorBox Manager</string>
+    <string name="change_server">Change server</string>
+    <string name="setup_title">Connect to your server</string>
+    <string name="setup_hint">Enter the address where TorBox Manager is hosted, for example https://your-space.hf.space or http://192.168.1.10:3000</string>
+    <string name="url_hint">https://your-server</string>
+    <string name="connect">Connect</string>
+    <string name="cancel">Cancel</string>
+    <string name="retry">Retry</string>
+    <string name="invalid_url">Enter a valid http:// or https:// address</string>
+    <string name="no_app">No app can open this link</string>
+</resources>
